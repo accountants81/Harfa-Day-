@@ -1,0 +1,8 @@
+{
+  "name": "خطة يوم عرفة",
+  "description": "تطبيق متكامل لمتابعة الأوراد والأذكار والأدعية والمهام في يوم عرفة المبارك، يعمل بالكامل بدون اتصال بالإنترنت",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
